@@ -1,0 +1,1 @@
+GooSlicer is an independent project, not affiliated with or endorsed by ELEGOO. · [Source](https://github.com/MooseOnTehLoose/gooslicer) · [Issues](https://github.com/MooseOnTehLoose/gooslicer/issues)
